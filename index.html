@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkillForge</title>
+  
+  <!-- Google Fonts: Inter (Body) + Playfair Display (Headings) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main navigation">
+      <a href="#" class="logo">Skill<span>Forge</span></a>
+      
+      <ul class="nav-links">
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#" class="btn btn-outline">Log In</a>
+        <a href="#" class="btn btn-primary">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">ELEVATE YOUR CAREER</span>
+        <h1>Master the skills that actually matter.</h1>
+        <p>Stop watching tutorials and start building. Join our platform to get hands-on courses taught by industry professionals.</p>
+        
+        <form class="search-form">
+          <label for="search" class="sr-only">Search courses</label>
+          <input type="text" id="search" placeholder="Search by topic or keyword...">
+          <button type="submit" class="btn btn-primary">Search</button>
+        </form>
+      </div>
+      
+      <div class="hero-image-wrapper">
+        <div class="hero-image-accent"></div>
+        <div class="hero-image">
+          <img src="https://picsum.photos/seed/study/600/500" alt="Student learning at a computer">
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORIES SECTION -->
+    <section id="courses" class="section">
+      <div class="section-title-wrap">
+        <h2>Explore Topics</h2>
+        <p>A quick way to find exactly what you're looking for.</p>
+      </div>
+      
+      <ul class="category-pills">
+        <li><span aria-hidden="true">💻</span> Coding</li>
+        <li><span aria-hidden="true">🎨</span> UI/UX Design</li>
+        <li><span aria-hidden="true">📈</span> Marketing</li>
+        <li><span aria-hidden="true">🌐</span> Languages</li>
+        <li><span aria-hidden="true">📚</span> Academic</li>
+        <li><span aria-hidden="true">🎵</span> Audio Production</li>
+      </ul>
+    </section>
+
+    <!-- COURSES & FILTERS SECTION -->
+    <section class="section section-alt">
+      <div class="catalog-layout">
+        
+        <aside class="sidebar-filters" aria-label="Course filters">
+          <h3>Filter Courses</h3>
+          
+          <div class="filter-group">
+            <label for="level">Difficulty Level</label>
+            <select id="level">
+              <option>All Levels</option>
+              <option>Beginner</option>
+              <option>Intermediate</option>
+              <option>Advanced</option>
+            </select>
+          </div>
+          
+          <div class="filter-group">
+            <label for="price">Price Range</label>
+            <select id="price">
+              <option>Free</option>
+              <option>Under 200₹</option>
+              <option>Premium</option>
+            </select>
+          </div>
+        </aside>
+
+        <div class="course-grid">
+          <article class="course-card">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/code3/400/220" alt="Code editor on a screen">
+            </div>
+            <div class="card-content">
+              <span class="badge">Beginner</span>
+              <h3>Modern Web Development</h3>
+              <p>HTML, CSS, JS and responsive design fundamentals.</p>
+              <div class="card-footer">
+                <span class="rating">⭐ 4.8</span>
+                <span class="price-tag">199₹</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/design3/400/220" alt="Design tools on a desk">
+            </div>
+            <div class="card-content">
+              <span class="badge">All Levels</span>
+              <h3>Graphic Design Masterclass</h3>
+              <p>Learn color theory, typography, and layout.</p>
+              <div class="card-footer">
+                <span class="rating">⭐ 4.5</span>
+                <span class="price-tag">249₹</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/data3/400/220" alt="Charts and graphs on a monitor">
+            </div>
+            <div class="card-content">
+              <span class="badge">Intermediate</span>
+              <h3>Business Analytics</h3>
+              <p>Data-driven decision making for modern business.</p>
+              <div class="card-footer">
+                <span class="rating">⭐ 4.7</span>
+                <span class="price-tag">299₹</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="course-card">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/music3/400/220" alt="Audio mixing board">
+            </div>
+            <div class="card-content">
+              <span class="badge">Beginner</span>
+              <h3>Music Production 101</h3>
+              <p>Learn the basics of mixing and mastering.</p>
+              <div class="card-footer">
+                <span class="rating">⭐ 4.9</span>
+                <span class="price-tag">199₹</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section id="testimonials" class="section">
+      <div class="section-title-wrap text-center">
+        <h2>Student Stories</h2>
+        <p>Hear from people who transformed their careers.</p>
+      </div>
+      
+      <div class="testimonial-grid">
+        <blockquote class="testimonial-card">
+          <p>"The structure is perfect. I went from zero to building my own projects in a month. The instructors are top-tier."</p>
+          <cite>— Sarah M., Software Engineer</cite>
+        </blockquote>
+        <blockquote class="testimonial-card">
+          <p>"Instructors actually respond to questions. It feels like a real classroom, not just a library of videos."</p>
+          <cite>— James K., Product Designer</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="section section-alt">
+      <div class="section-title-wrap text-center">
+        <h2>Simple, Transparent Pricing</h2>
+        <p>No hidden fees. Cancel anytime.</p>
+      </div>
+      
+      <div class="pricing-grid">
+        <article class="price-card">
+          <h3>Basic</h3>
+          <p class="price">0₹</p>
+          <p class="desc">Access to free courses and community forums.</p>
+          <a href="#" class="btn btn-outline">Get Started</a>
+        </article>
+        <article class="price-card featured">
+          <div class="badge-popular">Most Popular</div>
+          <h3>Pro</h3>
+          <p class="price">99₹<span>/mo</span></p>
+          <p class="desc">Unlimited access to all courses + certificates.</p>
+          <a href="#" class="btn btn-primary">Upgrade Now</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="section">
+      <div class="contact-layout">
+        <div class="contact-info">
+          <h2>Ready to start?</h2>
+          <p>Fill out the form and our team will get back to you within 24 hours. We're here to help you succeed.</p>
+          <ul class="contact-list">
+            <li>📧 support@rohan404exe@gmail.com</li>
+            <li>📞 +91 8765432109</li>
+          </ul>
+        </div>
+        
+        <form class="contact-form">
+          <div class="input-row">
+            <div class="form-group">
+              <label for="name">First Name</label>
+              <input type="text" id="name" placeholder="Jane" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" placeholder="jane@example.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">How can we help?</label>
+            <textarea id="message" rows="4" placeholder="Tell us about your goals..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <a href="#" class="logo">Skill<span>Forge</span></a>
+        <p>Build your future, one skill at a time.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+      </div>
+      <p class="copyright">&copy; 2025 SkillForge. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
